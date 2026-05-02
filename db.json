@@ -1,0 +1,202 @@
+{
+  "jobs": [
+    {
+      "position": "ui designer",
+      "company": "apple",
+      "location": "cupertino",
+      "type": "ofis",
+      "status": "reddedildi",
+      "id": "1005",
+      "date": 1728347492649247
+    },
+    {
+      "position": "mobile developer",
+      "company": "spotify",
+      "location": "stockholm",
+      "type": "hibrit",
+      "status": "devam ediyor",
+      "id": "1006",
+      "date": 1728347492649248
+    },
+    {
+      "position": "frontend dev",
+      "company": "netflix",
+      "location": "los angeles",
+      "type": "uzaktan",
+      "status": "başvuru yapıldı",
+      "id": "1007",
+      "date": 1728347492649249
+    },
+    {
+      "position": "backend dev",
+      "company": "tesla",
+      "location": "texas",
+      "type": "ofis",
+      "status": "devam ediyor",
+      "id": "1008",
+      "date": 1728347492649250
+    },
+    {
+      "position": "data analyst",
+      "company": "amazon",
+      "location": "berlin",
+      "type": "uzaktan",
+      "status": "tamamlandı",
+      "id": "1009",
+      "date": 1728347492649251
+    },
+    {
+      "position": "devops engineer",
+      "company": "google",
+      "location": "dublin",
+      "type": "hibrit",
+      "status": "devam ediyor",
+      "id": "1010",
+      "date": 1728347492649252
+    },
+    {
+      "position": "backend dev",
+      "company": "microsoft",
+      "location": "washington",
+      "type": "ofis",
+      "status": "devam ediyor",
+      "id": "1012",
+      "date": 1728347492649254
+    },
+    {
+      "position": "fullstack dev",
+      "company": "apple",
+      "location": "cupertino",
+      "type": "hibrit",
+      "status": "reddedildi",
+      "id": "1013",
+      "date": 1728347492649255
+    },
+    {
+      "position": "frontend dev",
+      "company": "netflix",
+      "location": "los angeles",
+      "type": "ofis",
+      "status": "tamamlandı",
+      "id": "1015",
+      "date": 1728347492649257
+    },
+    {
+      "position": "backend dev",
+      "company": "tesla",
+      "location": "texas",
+      "type": "hibrit",
+      "status": "başvuru yapıldı",
+      "id": "1016",
+      "date": 1728347492649258
+    },
+    {
+      "position": "mobile dev",
+      "company": "meta",
+      "location": "california",
+      "type": "ofis",
+      "status": "başvuru yapıldı",
+      "id": "1018",
+      "date": 1728347492649260
+    },
+    {
+      "position": "data engineer",
+      "company": "amazon",
+      "location": "berlin",
+      "type": "uzaktan",
+      "status": "devam ediyor",
+      "id": "1019",
+      "date": 1728347492649261
+    },
+    {
+      "position": "frontend dev",
+      "company": "microsoft",
+      "location": "menlo park",
+      "type": "hibrit",
+      "status": "tamamlandı",
+      "id": "1020",
+      "date": 1728347492649262
+    },
+    {
+      "position": "backend dev",
+      "company": "apple",
+      "location": "cupertino",
+      "type": "uzaktan",
+      "status": "devam ediyor",
+      "id": "1021",
+      "date": 1728347492649263
+    },
+    {
+      "position": "fullstack dev",
+      "company": "spotify",
+      "location": "stockholm",
+      "type": "ofis",
+      "status": "başvuru yapıldı",
+      "id": "1022",
+      "date": 1728347492649264
+    },
+    {
+      "position": "devops engineer",
+      "company": "netflix",
+      "location": "los angeles",
+      "type": "hibrit",
+      "status": "devam ediyor",
+      "id": "1023",
+      "date": 1728347492649265
+    },
+    {
+      "position": "backend",
+      "company": "facebook",
+      "location": "istanbul",
+      "status": "devam ediyor",
+      "type": "uzaktan",
+      "id": "JSdfyuSEM_s"
+    },
+    {
+      "position": "tester",
+      "company": "youtube",
+      "location": "istanbul",
+      "status": "başvuru yapıldı",
+      "type": "uzaktan",
+      "date": 1777706125021,
+      "id": "un4btGv9L3A"
+    },
+    {
+      "position": "frontend",
+      "company": "facebook",
+      "location": "istanbul",
+      "status": "tamamlandı",
+      "type": "uzaktan",
+      "date": 1777723534011,
+      "id": "HHfXw81N6DE"
+    },
+    {
+      "position": "backend",
+      "company": "youtube",
+      "location": "istanbul",
+      "status": "devam ediyor",
+      "type": "uzaktan",
+      "date": 1777723797062,
+      "id": "xJiwkcOy6jY"
+    },
+    {
+      "position": "frontend",
+      "company": "udemig",
+      "location": "istanbul",
+      "status": "devam ediyor",
+      "type": "uzaktan",
+      "date": 1777724576202,
+      "id": "Tf6DtI_2-6k"
+    },
+    {
+      "position": "frontend",
+      "company": "udemig",
+      "location": "istanbul",
+      "status": "devam ediyor",
+      "type": "uzaktan",
+      "date": 1777724821253,
+      "id": "sSL_oydeJ3c"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
